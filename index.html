@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fine Sport — indumentaria, accesorios y joyería.">
+  <title>Fine Sport | Clothing & Accessories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Fine Sport inicio">
+      <span class="brand-mark">FS</span>
+      <span><b>FINE</b><small>SPORT</small></span>
+    </a>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#destacados">Destacados</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#promos">Promos</a>
+      <a href="#mayorista">Mayorista</a>
+    </nav>
+    <button class="cart-btn" id="openCart" aria-label="Abrir carrito">
+      Carrito <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EST. 2026 · CLOTHING & ACCESSORIES</p>
+        <h1>Vestite <em>Fine.</em></h1>
+        <p class="hero-text">Ropa, joyas y accesorios seleccionados para un estilo moderno, limpio y con personalidad.</p>
+        <div class="hero-actions">
+          <a class="btn gold" href="#catalogo">Ver colección</a>
+          <a class="btn ghost" href="#promos">Ver promociones</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="fine-sport-logo.jpg" alt="Logo Fine Sport">
+      </div>
+    </section>
+
+    <section class="quick-categories">
+      <a href="#catalogo" data-filter-link="Remeras">REMERAS <span>→</span></a>
+      <a href="#catalogo" data-filter-link="Buzos">BUZOS <span>→</span></a>
+      <a href="#catalogo" data-filter-link="Pantalones">PANTALONES <span>→</span></a>
+      <a href="#catalogo" data-filter-link="Joyas">JOYAS <span>→</span></a>
+    </section>
+
+    <section id="destacados" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LO MÁS BUSCADO</p>
+          <h2>Favoritos de Fine Sport</h2>
+        </div>
+        <a href="#catalogo" class="text-link">Ver todo →</a>
+      </div>
+      <div id="featuredGrid" class="product-grid"></div>
+    </section>
+
+    <section id="promos" class="promo-banner">
+      <div>
+        <p class="eyebrow">FINE DEALS</p>
+        <h2>Promos, ofertas y conjuntos</h2>
+        <p>Encontrá combinaciones armadas y precios especiales. Las promociones pueden cambiar.</p>
+      </div>
+      <a class="btn light" href="#catalogo">Ver ofertas</a>
+    </section>
+
+    <section id="catalogo" class="section catalog-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">COLECCIÓN</p>
+          <h2>Elegí tu estilo</h2>
+        </div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Todos">Todo</button>
+        <button class="filter" data-filter="Remeras">Remeras</button>
+        <button class="filter" data-filter="Buzos">Buzos</button>
+        <button class="filter" data-filter="Pantalones">Pantalones</button>
+        <button class="filter" data-filter="Joyas">Joyas</button>
+        <button class="filter" data-filter="Accesorios">Accesorios</button>
+        <button class="filter" data-filter="Promos">Promos</button>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="mayorista" class="wholesale">
+      <div>
+        <p class="eyebrow">PARA REVENDEDORES</p>
+        <h2>Precio mayorista desde 5 unidades iguales</h2>
+        <p>Agregá 5 o más unidades del mismo producto y el sistema aplica automáticamente el precio mayorista.</p>
+      </div>
+      <div class="wholesale-card">
+        <strong>5+</strong>
+        <span>unidades del mismo producto</span>
+        <small>precio mayorista automático</small>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div><span>01</span><b>Compra simple</b><p>Armá tu pedido desde el catálogo.</p></div>
+      <div><span>02</span><b>WhatsApp</b><p>Tu pedido llega listo para confirmar.</p></div>
+      <div><span>03</span><b>Mayorista</b><p>5+ unidades iguales = precio especial.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="brand-mark">FS</span>
+      <div><b>FINE SPORT</b><small>CLOTHING · ACCESSORIES</small></div>
+    </div>
+    <p>© 2026 Fine Sport. Todos los derechos reservados.</p>
+  </footer>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-head">
+      <div><p class="eyebrow">TU PEDIDO</p><h2>Carrito</h2></div>
+      <button id="closeCart" class="icon-btn">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="cart-total"><span>Total estimado</span><strong id="cartTotal">$0</strong></div>
+      <p class="cart-note">El precio mayorista se aplica desde 5 unidades del mismo producto.</p>
+      <button id="sendWhatsapp" class="btn whatsapp">Enviar pedido por WhatsApp</button>
+      <button id="clearCart" class="clear-btn">Vaciar carrito</button>
+    </div>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+
+  <div id="toast" class="toast">Agregado al carrito</div>
+  <script src="script.js"></script>
+</body>
+</html>
